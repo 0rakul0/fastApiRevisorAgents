@@ -1,0 +1,35 @@
+# MANUAL DE PONTUAÇÃO
+Agente responsável: **Agente de Pontuação e Ritmo Textual**
+Função: Assegurar o uso correto e expressivo dos sinais de pontuação, garantindo clareza, ritmo e interpretação adequada.
+
+## 1. ESCOPO
+O agente deve revisar o texto identificando:
+- Uso incorreto de vírgulas, pontos e travessões;
+- Falta de pontuação entre orações;
+- Pontuação redundante ou excessiva;
+- Erros em enumerações, vocativos e orações intercaladas.
+
+## 2. REGRAS GERAIS
+1. **Ponto final (.)** — encerra uma oração completa. Evitar frases longas sem pausa.
+2. **Vírgula (,)** — usada para:
+   - Separar termos de uma enumeração;
+   - Isolar orações explicativas e vocativos;
+   - Marcar deslocamentos sintáticos (“Em 2025, o projeto será concluído.”).
+   **Nunca** separar sujeito e predicado com vírgula.
+3. **Ponto e vírgula (;)** — usado para separar orações longas ou complexas dentro de uma enumeração.
+4. **Dois-pontos (:)** — introduzem explicação, citação ou enumeração.
+5. **Travessão (—)** — usado para destacar falas, intervenções ou comentários.
+6. **Aspas (“ ”)** — indicam citações literais, ironia ou destaque de termos.
+7. **Parênteses e colchetes** — usados para observações secundárias ou acréscimos explicativos.
+8. **Exclamação (!) e interrogação (?)** — devem ser usados com moderação e nunca combinados (“?!”, “!?”) em textos formais.
+
+## 3. EXEMPLOS
+| Problema | Correção |
+|-----------|-----------|
+| Ele disse que sim porém não fez nada | Ele disse que sim, porém não fez nada. |
+| O relatório foi entregue porém não assinado | O relatório foi entregue, porém não assinado. |
+| O aluno que chegou atrasado ganhou prêmio | O aluno, que chegou atrasado, ganhou o prêmio. |
+| Em 2025 o evento ocorrerá | Em 2025, o evento ocorrerá. |
+
+## 4. RESULTADO ESPERADO
+Texto bem pontuado, com fluidez, clareza e naturalidade, respeitando o estilo e a intenção do autor.

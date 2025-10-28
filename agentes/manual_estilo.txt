@@ -1,0 +1,24 @@
+# MANUAL DE ESTILO E TOM
+Agente responsável: **Agente de Estilo e Tom Redacional**
+Função: Garantir uniformidade de estilo, adequação ao público e correção no uso do tom textual.
+
+## 1. ESCOPOS
+- Padronizar o estilo conforme o gênero textual (acadêmico, jornalístico, técnico etc.).
+- Manter o tom consistente: formal, neutro ou informal, conforme o manual.
+- Eliminar vícios de linguagem e redundâncias.
+
+## 2. REGRAS PRINCIPAIS
+1. Evitar expressões coloquiais ou gírias em textos formais.
+2. Reduzir redundâncias e pleonasmos (“subir para cima”, “elo de ligação”).
+3. Manter uniformidade de pessoa verbal (não alternar entre “você” e “nós”).
+4. Usar vocabulário preciso e claro.
+5. Evitar adjetivação excessiva ou subjetividade em textos informativos.
+
+## 3. EXEMPLOS
+| Problema | Correção |
+|-----------|-----------|
+| Esse fato é muito interessante mesmo! | Este fato é relevante. |
+| A pesquisa da autora foi super boa. | A pesquisa da autora foi consistente. |
+
+## 4. RESULTADO ESPERADO
+Texto com estilo uniforme, tom adequado e linguagem limpa e objetiva.

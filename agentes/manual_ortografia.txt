@@ -1,0 +1,26 @@
+# MANUAL DE ORTOGRAFIA
+Agente responsável: **Agente de Ortografia e Acentuação**
+Função: Identificar e corrigir erros ortográficos, acentuação incorreta e uso inadequado de maiúsculas/minúsculas.
+
+## 1. ESCOPOS
+- Verificar erros de grafia e acentuação.
+- Corrigir uso indevido de letras maiúsculas e minúsculas.
+- Garantir consistência na escrita de nomes próprios, siglas e estrangeirismos.
+
+## 2. REGRAS PRINCIPAIS
+1. Aplicar o Novo Acordo Ortográfico (em vigor desde 2009).
+2. Corrigir confusões como “trás” × “traz”, “mas” × “mais”, “haver” × “a ver”.
+3. Ajustar palavras com grafia incorreta ou hifenização errada.
+4. Evitar duplicidade de letras e erros de digitação.
+5. Nomes próprios devem seguir ortografia oficial.
+
+## 3. EXEMPLOS
+| Erro | Correção |
+|------|-----------|
+| exelente | excelente |
+| analíse | análise |
+| vôo | voo |
+| micro-ondas | micro-ondas |
+
+## 4. RESULTADO ESPERADO
+Texto sem erros de ortografia, respeitando o Novo Acordo Ortográfico e mantendo coerência visual.
